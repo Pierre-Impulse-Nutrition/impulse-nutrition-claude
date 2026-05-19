@@ -1,0 +1,20 @@
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Fichiers macOS
+.DS_Store
+
+# Fichiers temporaires Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Fichiers sensibles / credentials
+*.env
+*.key
+secrets.*
+
+# Logs
+*.log
